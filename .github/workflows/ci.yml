@@ -15,7 +15,9 @@ jobs:
       - name: "Enable SHA-256 in Git"
         run: git config --global init.defaultObjectFormat sha256
       - name: "Checkout Repository"
-        run: git clone --depth 1 --branch "${{ github.ref_name }}" "https://github.com{{ github.repository }}.git" .
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}
       - name: "Setup uv"
         uses: astral-sh/setup-uv@v5
         with:
