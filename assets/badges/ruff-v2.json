@@ -1,0 +1,9 @@
+{
+  "label": "",
+  "message": "ruff",
+  "logoSvg": "",
+  "logoWidth": 10,
+  "labelColor": "grey",
+  "color": "#261230",
+  "link": ["https://github.com/astral-sh/ruff","https://github.com/astral-sh/ruff"]
+}

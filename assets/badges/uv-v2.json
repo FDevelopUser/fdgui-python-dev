@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "label": "",
+  "message:": "uv",
+  "logoSvg": "",
+  "logoWidth": 10,
+  "color": "#261230",
+  "link": ["https://github.com/astral-sh/uv","https://github.com/astral-sh/uv"]
+}
