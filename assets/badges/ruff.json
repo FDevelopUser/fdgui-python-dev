@@ -1,7 +1,7 @@
 {
   "label": "",
   "message": "ruff",
-  "logoSvg": "",
+  "logoSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"100\" height=\"100\" viewBox=\"0 0 100 100\" fill=\"none\"><image href=\"https://raw.githubusercontent.com/FDevelopUser/fdgui-python-dev/refs/heads/main/assets/icons/ruff.svg\" x=\"0\" y=\"0\" width=\"100\" height=\"100\"/></svg>",
   "logoWidth": 10,
   "labelColor": "grey",
   "color": "#261230",
