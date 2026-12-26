@@ -12,6 +12,8 @@ jobs:
     name: "Continuous Integration"
     runs-on: ubuntu-latest
     steps:
+      - name: "Enable SHA-256 in Git"
+        run: git config --global init.defaultObjectFormat sha256
       - name: "Checkout Repository"
         run: git clone --depth 1 --branch "${{ github.ref_name }}" "https://github.com{{ github.repository }}.git" .
       - name: "Setup uv"
