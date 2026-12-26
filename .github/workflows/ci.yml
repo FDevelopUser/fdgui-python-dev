@@ -13,9 +13,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: "Checkout Repository"
-        uses: actions/checkout@v4
-        with:
-          ref: ${{ github.ref }}
+        run: git clone --depth 1 --branch "${{ github.ref_name }}" "https://github.com{{ github.repository }}.git" .
       - name: "Setup uv"
         uses: astral-sh/setup-uv@v5
         with:
